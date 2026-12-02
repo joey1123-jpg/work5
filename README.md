@@ -20,4 +20,3 @@
 
 - `assets/cover-drink-route.png`：首頁主視覺。
 - `assets/ten-drink-concepts.png`：十款飲品卡片使用的概念圖拼版。
-

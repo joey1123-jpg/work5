@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f3e9" />
+    <meta name="description" content="飲日研究所 Sip Lab，為手搖飲愛好者整理茶底、風味與配料靈感。用直覺篩選，找到今天想喝的那一杯。" />
+    <meta name="keywords" content="台灣手搖飲, 飲料推薦, 手搖飲推薦, 鮮果茶, 奶茶, 茶飲探索, 飲日研究所" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="飲日研究所 Sip Lab｜今天想喝哪一杯？" />
+    <meta property="og:description" content="依茶底、風味與配料探索你的下一杯手搖飲。" />
+    <meta property="og:image" content="assets/cover-drink-route.png" />
+    <title>飲日研究所 Sip Lab｜今天想喝哪一杯？</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <div class="splash-screen" id="splash-screen" aria-hidden="true">
+      <div class="splash-inner">
+        <span class="splash-overline">A LITTLE SIP, A BRIGHTER DAY</span>
+        <div class="splash-cup">
+          <span class="splash-straw"></span>
+          <span class="splash-lid"></span>
+          <span class="splash-cup-body">
+            <span class="splash-tea"></span>
+            <span class="splash-label">SIP LAB</span>
+            <span class="splash-pearls"><i></i><i></i><i></i></span>
+          </span>
+        </div>
+        <div class="splash-wordmark"><strong>飲日研究所</strong><span>SIP LAB · TAIWAN</span></div>
+        <p class="splash-tagline">讓風味帶路</p>
+        <div class="splash-progress"><span></span></div>
+      </div>
+    </div>
+    <div class="topline"><span class="topline-dot"></span> 台灣手搖飲風味探索企劃 <span class="topline-side">一杯一個小日常　/　Sip into your day</span></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="飲日研究所首頁">
+        <span class="brand-mark" aria-hidden="true">飲</span>
+        <span class="brand-copy"><strong>飲日研究所</strong><small>SIP LAB · TAIWAN</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#discover">找一杯</a>
+        <a href="#brands">品牌索引</a>
+        <a href="#about">關於我們</a>
+      </nav>
+      <a class="nav-cta" href="#discover">開始探索 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT SIP STARTS HERE</div>
+          <h1 id="hero-title">今天想喝哪一杯？<br /><em>讓風味帶路。</em></h1>
+          <p class="hero-intro">從茶香、果韻到奶香口感，找到最對今天心情的手搖飲靈感。</p>
+          <a class="button button-dark" href="#discover">探索十種風味 <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="sparkle">✳</span> 給忙碌日常的一份輕鬆選擇</div>
+          <div class="hero-stamp" aria-hidden="true"><span>FIND YOUR<br />FAVORITE SIP</span><b>✳</b></div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/cover-drink-route.png" alt="四杯不同風味的手搖飲與蜿蜒探索路線" />
+          <div class="image-label"><span class="label-dot"></span> FLAVOR ROUTE <span>01—10</span></div>
+          <div class="hero-caption"><span>一趟小小風味旅行</span><span class="caption-arrow">↗</span></div>
+        </div>
+        <div class="hero-index" aria-hidden="true">01 / 03</div>
+      </section>
+
+      <section class="intro-strip" aria-label="網站特色">
+        <div><span class="strip-number">01</span><p><strong>先選心情</strong><small>清爽、奶香或果韻</small></p></div>
+        <span class="strip-separator" aria-hidden="true">✳</span>
+        <div><span class="strip-number">02</span><p><strong>再看風味</strong><small>茶底、配料一眼懂</small></p></div>
+        <span class="strip-separator" aria-hidden="true">✳</span>
+        <div><span class="strip-number">03</span><p><strong>回到官方</strong><small>菜單門市以品牌資訊為準</small></p></div>
+      </section>
+
+      <section class="discover-section section-pad" id="discover" aria-labelledby="discover-title">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE FLAVOR FINDER</div>
+            <h2 id="discover-title">挑一種<span>今天的味道</span></h2>
+          </div>
+          <p>十款風味提案，從茶香到果香。<br />先選類型，也可以直接搜尋關鍵字。</p>
+        </div>
+
+        <div class="finder-panel">
+          <div class="filter-row" role="group" aria-label="依飲品類型篩選">
+            <span class="filter-label">我想喝</span>
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">全部風味 <span>10</span></button>
+            <button class="filter-chip" type="button" data-filter="fruit" aria-pressed="false">鮮果茶</button>
+            <button class="filter-chip" type="button" data-filter="milk" aria-pressed="false">奶香系</button>
+            <button class="filter-chip" type="button" data-filter="tea" aria-pressed="false">純茶系</button>
+            <button class="filter-chip" type="button" data-filter="treat" aria-pressed="false">療癒系</button>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">搜尋茶底、果香或配料</span>
+            <input id="drink-search" type="search" placeholder="搜尋茶底、果香或配料" autocomplete="off" />
+            <kbd>↵</kbd>
+          </label>
+        </div>
+
+        <div class="results-bar"><p id="results-count" aria-live="polite">找到 10 款風味</p><span>CONCEPT MENU <span aria-hidden="true">✳</span></span></div>
+        <div class="drink-grid" id="drink-grid" aria-live="polite"></div>
+        <div class="no-results" id="no-results" hidden>
+          <span aria-hidden="true">☕</span><p>還沒找到這個風味。</p><button type="button" id="reset-filters">清除篩選，重新開始</button>
+        </div>
+        <p class="concept-note"><span aria-hidden="true">✳</span> 卡片為專題概念飲品與示意圖片，非品牌現行菜單；實際品項、成分、價格與供應資訊請以各品牌公告為準。</p>
+      </section>
+
+      <section class="brand-section" id="brands" aria-labelledby="brands-title">
+        <div class="brand-section-top">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> OFFICIAL BRAND LINKS</div>
+          <span class="brand-count">FIELD NOTES　/　01—05</span>
+        </div>
+        <div class="brand-section-heading">
+          <h2 id="brands-title">靈感出發，<br /><em>回到品牌官網。</em></h2>
+          <p>整理五個台灣飲品品牌的官方入口。菜單、門市與最新消息，點選後以品牌公告為準。</p>
+        </div>
+        <div class="brand-links">
+          <a href="https://macutea.com.tw/" target="_blank" rel="noopener noreferrer"><span class="brand-no">01</span><span class="brand-name">麻古茶坊<small>MACU TEA</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.chingshin.tw/" target="_blank" rel="noopener noreferrer"><span class="brand-no">02</span><span class="brand-name">清心福全<small>CHINGSIN</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.milksha.com/" target="_blank" rel="noopener noreferrer"><span class="brand-no">03</span><span class="brand-name">迷客夏<small>MILKSHA</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.dayungs.com/" target="_blank" rel="noopener noreferrer"><span class="brand-no">04</span><span class="brand-name">大苑子<small>DAYUNG'S</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.wootea.com/" target="_blank" rel="noopener noreferrer"><span class="brand-no">05</span><span class="brand-name">五桐號<small>WOOTEA</small></span><span class="brand-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="brand-bottom"><span>EXPLORE WITH CURIOSITY</span><span>OFFICIAL LINKS OPEN IN A NEW TAB ↗</span></div>
+      </section>
+
+      <section class="about-section section-pad" id="about" aria-labelledby="about-title">
+        <div class="about-mark" aria-hidden="true"><span>飲</span><small>SIP<br />LAB</small></div>
+        <div class="about-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> ABOUT SIP LAB</div>
+          <h2 id="about-title">一杯飲料，<br /><em>一點日常靈感。</em></h2>
+          <p>飲日研究所是一份關於台灣手搖飲的風味探索企劃。我們把茶底、香氣和口感拆開來看，讓選飲料這件小事，也能多一點發現。</p>
+          <div class="about-tags"><span>茶底探索</span><span>風味筆記</span><span>生活提案</span></div>
+        </div>
+        <div class="about-side">
+          <div class="about-sticker">MAKE<br />TODAY<br /><b>A LITTLE<br />BRIGHTER.</b><span>✳</span></div>
+          <p>社群帳號與數據分析<br />將於企劃後續階段建置。</p>
+        </div>
+      </section>
+
+      <section class="faq-section" aria-labelledby="faq-title">
+        <div class="faq-title"><div class="eyebrow"><span class="eyebrow-line"></span> GOOD TO KNOW</div><h2 id="faq-title">喝之前，<br />先知道這些。</h2></div>
+        <div class="faq-list">
+          <details><summary>這裡的飲品是品牌現售品項嗎？<span aria-hidden="true">＋</span></summary><p>不是。飲品卡是專題企劃中的風味概念與示意圖，不代表任何品牌的現售菜單。</p></details>
+          <details><summary>菜單、價格或門市資訊要去哪裡查？<span aria-hidden="true">＋</span></summary><p>請點選上方的品牌索引，前往各品牌官方網站確認最新資訊。商品供應與售價可能因地區、門市和期間而不同。</p></details>
+          <details><summary>甜度、冰量和過敏原怎麼確認？<span aria-hidden="true">＋</span></summary><p>下單前請向門市確認可調整選項與完整成分；有食物過敏或特殊需求時，請以品牌提供的資訊為準。</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">飲</span><span class="brand-copy"><strong>飲日研究所</strong><small>SIP LAB · TAIWAN</small></span></a>
+      <p>把日常喝出一點新靈感。<br /><small>課堂專題概念網站｜© 飲日研究所</small></p>
+      <a class="back-top" href="#top">回到頁首 <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog class="drink-dialog" id="drink-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="關閉飲品詳情">×</button>
+      <div class="dialog-art" id="dialog-art" aria-hidden="true"></div>
+      <div class="dialog-body"><div class="eyebrow"><span class="eyebrow-line"></span> SIP LAB FLAVOR NOTE</div><p class="dialog-kicker" id="dialog-kicker"></p><h2 id="dialog-title"></h2><p class="dialog-description" id="dialog-description"></p><div class="dialog-tags" id="dialog-tags"></div><div class="dialog-meta"><span>推薦心情</span><strong id="dialog-mood"></strong></div><p class="dialog-disclaimer">此為風味概念提案；非品牌現售品項。</p></div>
+    </dialog>
+    <script src="app.js" defer></script>
+  </body>
+</html>
